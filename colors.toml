@@ -1,0 +1,33 @@
+# iDrinkCoffee.com, from the 1A storefront design language.
+# "derived" marks hues the brand has no text-safe version of.
+mode = "light"
+
+accent = "#DF3010"             # IDC Orange
+selection = "#FFDCD3"          # IDC Light Red
+muted = "#786E6B"              # derived: IDC Subtle, darkened to pass AA
+
+background = "#F9F7F5"         # IDC Light
+dark_background = "#F6F3F0"    # IDC Background
+darker_background = "#EAE7E6"  # IDC Border
+lighter_background = "#F3E5D2" # Tuscany 100
+
+foreground = "#3F3836"         # IDC Title
+dark_foreground = "#6D625F"    # IDC Body
+light_foreground = "#575453"   # IDC Body Title
+bright_foreground = "#161211"  # 1A dark surface
+
+red = "#DF3010"                # IDC Orange (brand error state)
+yellow = "#A06C14"             # derived: IDC Star
+orange = "#C36537"             # IDC Border Orange
+green = "#4B7A57"              # derived: IDC Light Green
+cyan = "#2A7F80"               # derived: IDC Dark Green
+blue = "#3B6C84"               # derived: IDC Blue
+magenta = "#A3566F"            # derived: IDC Berry
+brown = "#90432D"              # Tuscany 700
+
+bright_red = "#B45D34"         # Tuscany 600
+bright_yellow = "#8A5A0C"      # derived: IDC Star
+bright_green = "#2F6242"       # derived: IDC Light Green
+bright_cyan = "#1B4B4B"        # IDC Dark Green
+bright_blue = "#2D4A58"        # IDC Blue
+bright_magenta = "#874059"     # derived: IDC Berry
