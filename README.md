@@ -30,4 +30,6 @@ Five wallpapers at 5120x2160 (21:9).
 
 The four photographic wallpapers are AI-generated. The fifth is the iDrinkCoffee.com logo.
 
-The iDrinkCoffee.com name and logo belong to iDrinkCoffee.com.
+## License
+
+[MIT](LICENSE), except for the iDrinkCoffee.com name and logo, which belong to iDrinkCoffee.com and are not licensed for reuse. See [NOTICE.md](NOTICE.md) for the files this affects.
