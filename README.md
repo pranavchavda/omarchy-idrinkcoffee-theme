@@ -30,6 +30,18 @@ Five wallpapers at 5120x2160 (21:9).
 
 The four photographic wallpapers are AI-generated. The fifth is the iDrinkCoffee.com logo.
 
+### Intros
+
+Each wallpaper has a short intro video in `backgrounds/intros/` that ends on the wallpaper itself:
+
+- **Quiet confidence**: window light sweeps across the wall and a drop of espresso ripples the crema.
+- **Fresh roast**: the beans tumble in and settle.
+- **IDC blue**: a lamp finds the red cup and its steam curls up.
+- **Origin**: a starry night turns to sunrise over the farm.
+- **Logo**: a coffee bean rolls in, raises the letters and parks as the "o" in ".com".
+
+Turn intros on or off with `omarchy theme bg intro enable` or `omarchy theme bg intro disable`.
+
 ## License
 
 [MIT](LICENSE), except for the iDrinkCoffee.com name and logo, which belong to iDrinkCoffee.com and are not licensed for reuse. See [NOTICE.md](NOTICE.md) for the files this affects.
