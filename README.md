@@ -1,3 +1,5 @@
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/idrinkcoffee)
+
 # iDrinkCoffee theme for Omarchy
 
 A light [Omarchy](https://omarchy.org) theme built from the [iDrinkCoffee.com](https://idrinkcoffee.com) storefront design language: warm off-white surfaces, soft brown-black text and a single vermilion-orange accent.
